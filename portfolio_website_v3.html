@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pelin - Instructional Designer & E-learning Developer</title>
+<meta name="portfolio content="Very cool portfolio of an instructional designer and e-learning developer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --violet:#5014FF; --lime:#C8F23A; --plum:#14082E; --cream:#F6F2E4; --lilac:#E4DAFF; --ink:#2A1B45;
+  --display:"Bagel Fat One","Arial Rounded MT Bold","Trebuchet MS",sans-serif;
+  --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 1.1rem/1.65 var(--body);overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+.on-light :focus-visible{outline-color:var(--violet)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.9;margin:0;text-transform:uppercase}
+p{max-width:58ch;margin:.7rem 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.4rem}
+
+/* hero */
+.hero{background:var(--violet);color:#fff;position:relative;overflow:hidden;padding-bottom:6rem}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.4rem 1.4rem;max-width:1200px;margin:0 auto}
+.nav .logo{font:400 1.5rem var(--display);text-decoration:none;color:#fff}
+.nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+.nav a{text-decoration:none;font-weight:500}
+.nav ul a:not(.pill):hover{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:5px}
+.pill{background:var(--lime);color:var(--plum);font-weight:700;padding:.5rem 1.2rem;border-radius:999px}
+.stack{position:relative;z-index:2;padding-top:2rem}
+.stack h1 span{display:block;font-size:clamp(3.4rem,14.5vw,12.5rem);letter-spacing:-.01em}
+.stack .w1{color:#fff}
+.stack .w2{color:var(--lime);margin-left:5vw}
+.stack .w3{color:#fff;margin-left:20vw}
+.stack .w4{color:var(--lime);margin-left:8vw}
+.fig{position:absolute;right:max(1.4rem,calc((100vw - 1200px)/2 + 1.4rem));top:42rem;width:min(34vw,360px);aspect-ratio:1;z-index:1}
+.fig .disc{position:absolute;inset:0;background:var(--plum);border-radius:50%}
+.fig .photo{position:absolute;inset:14% 14% 0;background:var(--lilac);color:var(--plum);border-radius:50% 50% 0 0;display:grid;place-items:center;text-align:center;font-size:.9rem;padding:1rem;overflow:hidden}
+.fig img{width:115%;height:115%;object-fit:cover}
+.conf{position:absolute;z-index:1}
+.dia{width:34px;height:46px;background:var(--lime);transform:rotate(-24deg) skewX(-14deg);right:44%;top:46rem}
+.dot{width:36px;height:36px;border-radius:50%;background:var(--plum);left:2.5%;top:30rem}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:4rem;align-items:start;position:relative;z-index:2}
+.intro p{font:300 clamp(1.5rem,2.6vw,2.2rem)/1.55 var(--body);max-width:24em;margin:0}
+.circled{position:relative;white-space:nowrap;display:inline-block}
+.circled svg{position:absolute;left:-14px;top:-12px;width:calc(100% + 28px);height:calc(100% + 24px);fill:none;stroke:var(--lime);stroke-width:3;stroke-linecap:round;overflow:visible}
+.spark{position:absolute;right:6%;top:-14px;width:44px;fill:none;stroke:var(--lime);stroke-width:2.5;stroke-linejoin:round;transform:rotate(14deg)}
+.sticker{margin-left:auto;max-width:330px;background:var(--lime);color:var(--plum);border:6px solid #fff;padding:1.2rem 1.4rem;transform:rotate(3deg);text-decoration:none;display:block;font-weight:500;line-height:1.4;transition:transform .2s}
+.sticker:hover{transform:rotate(0deg) scale(1.03)}
+.sticker b{display:block;font:400 1.7rem/1 var(--display);text-transform:uppercase;margin-bottom:.4rem}
+.cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;background:var(--lime);color:var(--plum);font:700 1.05rem var(--body);padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;border:2px solid var(--lime)}
+.btn:hover{transform:rotate(-1.5deg)}
+.btn.alt{background:transparent;color:#fff;border-color:#fff}
+
+/* sections on cream */
+section.lt{padding:8rem 0}
+.big{font-size:clamp(4rem,17vw,13rem);color:var(--violet);margin-bottom:3rem}
+.rot-l{transform:rotate(-4deg);transform-origin:left bottom;margin-left:-.5rem}
+.rot-r{transform:rotate(2.5deg);transform-origin:left bottom}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none;margin:1.6rem 0 0}
+.skills li{border:2px solid var(--violet);color:var(--violet);border-radius:999px;padding:.2rem 1rem;font-weight:500}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6rem;margin-top:5rem}
+.cols h3{font-size:2.4rem;color:var(--violet);margin-bottom:1.4rem}
+.xp-block{margin-top:6rem}
+.xp-block h3{font-size:clamp(2.2rem,4.5vw,3.2rem);color:var(--violet);margin-bottom:2rem}
+.xp{display:grid;grid-template-columns:230px 1fr;gap:2rem;border-top:2px solid var(--plum);padding:2.2rem 0 2.6rem}
+.xp-block>div>.xp:last-child{border-bottom:2px solid var(--plum)}
+.xp .dt{font-weight:700;color:var(--violet);margin:0}
+.xp .mt{font-size:.95rem;margin:.2rem 0 0}
+.xp h4{font:500 clamp(1.4rem,2.6vw,1.9rem)/1.2 var(--body);color:var(--plum);margin:0}
+.xp .org{font-weight:700;color:var(--violet);margin:.2rem 0 .8rem}
+.xp p{margin:.4rem 0}
+.xp details{margin-top:1.2rem}
+.xp summary{cursor:pointer;font-weight:700;color:var(--violet);list-style:none;display:inline-flex;align-items:center;gap:.6rem}
+.xp summary::-webkit-details-marker{display:none}
+.xp summary::after{content:"+";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--violet);color:#fff;font-size:1.2rem;line-height:1}
+.xp details[open] summary::after{content:"\2013"}
+.xp ul{margin:.9rem 0 0;padding-left:1.2rem}
+.xp li{margin:.45rem 0}
+.item{border-top:2px solid var(--plum);padding:1.2rem 0 2rem}
+.item h4{font:700 1.25rem var(--body);margin:0}
+.item .when{color:var(--violet);font-weight:700;margin:.2rem 0 0}
+
+/* work list */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.filters button{font:700 1rem var(--body);padding:.45rem 1.2rem;border-radius:999px;border:2px solid var(--violet);background:transparent;color:var(--violet);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--violet);color:#fff}
+.list{border-bottom:2px solid var(--plum)}
+.row{border-top:2px solid var(--plum)}
+.row summary{display:flex;align-items:center;gap:1.2rem;padding:1.7rem .6rem;cursor:pointer;list-style:none;transition:background .2s,padding-left .2s}
+.row summary::-webkit-details-marker{display:none}
+.row summary:hover{background:var(--lime);padding-left:1.4rem}
+.row .n{font:400 clamp(1.3rem,2.6vw,2rem)/1 var(--display);color:var(--violet);min-width:2.4ch}
+.row .t{flex:1;font:500 clamp(1.4rem,3.2vw,2.4rem)/1.15 var(--body);color:var(--plum)}
+.row .tags{font-weight:700;color:var(--violet);margin:0 0 1rem}
+.row .bh{font:700 1.1rem var(--body);color:var(--violet);margin:1.6rem 0 .2rem}
+.shots{display:grid;gap:1.8rem;align-content:start}
+.shots .bh{margin:0}
+.shots .tilt:nth-of-type(even){transform:rotate(2.5deg)}
+.shot{margin:0;background:#fff;border:6px solid #fff;box-shadow:0 0 0 2px var(--plum);transform:rotate(-1.5deg)}
+.shot:nth-child(odd){transform:rotate(1.5deg)}
+.shot img,.shot video{display:block;width:100%;height:auto}
+.shot iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.shot figcaption{padding:.7rem .5rem .3rem;font-size:.95rem;font-weight:500;color:var(--plum)}
+.shot img{cursor:zoom-in}
+dialog.box{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;overflow:visible}
+dialog.box::backdrop{background:rgba(20,8,46,.9)}
+dialog.box img{display:block;max-width:94vw;max-height:84vh;margin:auto;border-radius:8px;background:#fff}
+
+.row .body.gallery{grid-template-columns:1fr}
+.gallery .shots{display:flex;flex-wrap:wrap;gap:2.2rem;align-items:flex-start}
+.gallery .shots .bh{flex:0 0 100%}
+.gallery .shot{width:fit-content;max-width:100%;flex:0 0 auto}
+
+.gallery .shot img{width:auto;max-width:100%;max-height:560px;margin:0 auto}
+
+dialog.box{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;overflow:visible}
+dialog.box::backdrop{background:rgba(20,8,46,.9)}
+dialog.box img{display:block;max-width:94vw;max-height:84vh;margin:auto;border-radius:8px;background:#fff}
+
+.work-intro{font:300 clamp(1.3rem,2.4vw,1.8rem)/1.5 var(--body);max-width:34em;margin:0 0 3rem}
+.row .m{font-weight:500;font-size:.95rem;color:var(--ink);text-align:right;max-width:20ch}
+.row .pl{width:36px;height:36px;border-radius:50%;background:var(--violet);position:relative;flex:none;transition:transform .25s}
+.row .pl::before,.row .pl::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:3px;background:#fff;transform:translate(-50%,-50%)}
+.row .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.row[open] .pl{transform:rotate(45deg)}
+.row .body{display:grid;grid-template-columns:1fr 1fr;gap:3rem;padding:1rem .6rem 3rem}
+.row .tilt{background:var(--lilac);border:6px solid #fff;transform:rotate(-3deg);min-height:200px;display:grid;place-items:center;text-align:center;padding:1rem;color:var(--plum);font-weight:500;box-shadow:0 0 0 2px var(--plum)}
+.row ul{margin:.6rem 0 0;padding-left:1.2rem}
+.row .role{color:var(--violet);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:2rem}
+.grid figure{margin:0;border:6px solid #fff;box-shadow:0 0 0 2px var(--plum);transform:rotate(-2deg)}
+.grid img{width:100%;display:block}
+
+/* contact */
+.contact{background:var(--violet);color:#fff;padding:8rem 0 6rem;overflow:hidden}
+.contact h2{font-size:clamp(4rem,17vw,13rem);color:var(--lime);transform:rotate(-3deg);transform-origin:left bottom;margin-bottom:3rem}
+.mail{font:300 clamp(1.5rem,4vw,3rem)/1.2 var(--body);display:inline-block;margin:1rem 0 2rem;text-decoration-color:var(--lime);text-decoration-thickness:3px;text-underline-offset:8px}
+footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem 2.5rem;font-size:.9rem}
+
+@media (max-width:860px){
+  .fig{position:relative;right:auto;top:auto;width:min(70vw,300px);margin:2rem 0 0 auto}
+  .stack .w2,.stack .w3,.stack .w4{margin-left:0}
+  .conf{display:none}
+  .xp{grid-template-columns:1fr;gap:.6rem}
+  .xp-block{margin-top:4rem}
+  .intro,.cols,.row .body{grid-template-columns:1fr;gap:2.4rem}
+  .sticker{margin:0}
+  section.lt{padding:5rem 0}
+  .row .m{display:none}
+  .contact{padding:5rem 0 4rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticker,.row summary,.row .pl{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#home">Pelin</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="pill cv" href="#" target="_blank">Download CV</a></li>
+    </ul>
+  </nav>
+
+  <div class="wrap">
+    <div class="stack">
+      <h1><span class="w1">Learning</span><span class="w2">Experience</span><span class="w3">Design</span><!--<span class="w4">design</span>--></h1>
+    </div>
+    <div class="fig" aria-label="Photo of me">
+      <div class="disc"></div>
+      <div class="photo" id="photo"><img src="foto-portfolyo.jpg" alt="bne"></div>
+    </div>
+    <span class="conf dia" aria-hidden="true"></span><span class="conf dot" aria-hidden="true"></span>
+
+    <div class="intro">
+      <div style="position:relative">
+        <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 16 L37 20 L24 24 L20 37 L16 24 L3 20 L16 16 Z"/></svg>
+        <p>I’m Pelin, an instructional designer based in Türkiye. I build
+          <span class="circled">e-learning<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M12 32 C8 8 188 2 196 26 C204 54 40 60 14 38"/></svg></span>
+          that people finish, remember and enjoy, mixing learning theory, research and a bit of code.</p>
+        <div class="cta">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn alt cv" href="#" target="_blank">Download CV</a>
+        </div>
+      </div>
+      <!--<a class="sticker" href="#work"><b>Now building</b>Evolution, an interactive e-learning module. Case study coming soon.</a>-->
+    </div>
+  </div>
+</header>
+
+<main class="on-light">
+<section class="lt" id="about">
+  <div class="wrap">
+    <h2 class="big rot-r">About</h2>
+    <p>I come from teaching and research, and I build on it with instructional design, e-learning development and programming. I care about why a learning experience is designed the way it is, not only how it looks.</p>
+    <ul class="skills" aria-label="Skills">
+      <li>Instructional design</li>
+      <li>ADDIE</li>
+      <li>Bloom’s Taxonomy</li>
+      <li>Articulate Storyline</li>
+      <li>Usability testing</li>
+      <li>HTML / CSS / JavaScript</li>
+      <li>Storyboarding</li>
+      <li>Learning experience design</li>
+      <li>E-learning development</li>
+    </ul>
+    <div class="xp-block"><h3>Experience</h3><div id="exp"></div></div>
+    <div class="xp-block"><h3>Education</h3><div id="edu"></div></div>
+  </div>
+</section>
+
+<section class="lt" id="work" style="padding-top:2rem">
+  <div class="wrap">
+    <h2 class="big rot-l">Work</h2>
+    <p class="work-intro">A selection of projects where I bring together instructional design, educational technology, and visual creativity.</p>
+    <div class="filters" role="group" aria-label="Filter projects" id="filters"></div>
+    <div class="list" id="list"></div>
+  </div>
+</section>
+
+<section class="lt" id="illustrations" hidden style="padding-top:2rem">
+  <div class="wrap">
+    <h2 class="big rot-r">Drawings</h2>
+    <div class="grid" id="illusGrid"></div>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Say hi</h2>
+    <p style="font-weight:300;font-size:1.4rem">Open to instructional design and e-learning roles, remote and international, and to collaborations.</p>
+    <a class="mail" href="mailto:karadalpelin@gmail.com">karadalpelin@gmail.com</a>
+    <div class="cta">
+      <a class="btn alt" href="https://www.linkedin.com/in/pelin-karadal-75b323262/" rel="noopener">LinkedIn</a>
+      <a class="btn cv" href="#" target="_blank">Download CV</a>
+    </div>
+  </div>
+</section>
+<footer>© <span id="yr"></span> Pelin</footer>
+
+<script>
+/*  PROJECT HEREEEEE  */
+const CV_URL = "files/cv_pelin_karadal.pdf";
+const PROJECTS = [
+  { title:"METU Student Orientation", tags:"Interactive E-learning | Articulate Storyline | SCORM", open:true,
+    intro:["Starting university can be overwhelming. At METU, new students need to navigate a large campus, understand university procedures, and find reliable information across various sources. Some practical knowledge is also passed down informally through more experienced students.","The goal of this project was to bring essential official and experience-based information together in one accessible learning experience."],
+    blocks:[
+      {h:"My contribution", items:["Conducted needs and learner analysis and helped define the learning objectives.","Gathered, organized, and developed the learning content.","Created storyboards for the entire learning experience.","Designed and developed interactive learning materials in Articulate Storyline, including informational slides, quizzes, and mini-games.","Created an interactive campus navigation game using an illustrated map of METU, allowing learners to practise locating important places."]},
+      {h:"Design & development", text:"The project followed an instructional design process informed by ADDIE. The final course was published as a SCORM package for integration into a learning management system."}],
+    showcase:[
+      {img:"images/metu_orientation4.png"},
+      /*{img:"images/metu_orientation2.png"},*/
+      {video:"videos/minigame_metu.mp4"},
+      ]
+  },
+  { title:"Evolution in Action", tags:"Microlearning | Instructional Design | HTML5",
+    intro:["How does natural selection change a population over generations? This independent portfolio project explores the fundamentals of evolution through a short, interactive learning experience designed for adults without a specialized biology background."],
+    blocks:[
+      {h:"Design process", items:["Defined the target audience and developed a fictional learner persona.","Established measurable learning objectives using Bloom’s Taxonomy.","Structured the content and learning activities using the ADDIE framework.","Designed assessment questions aligned with the learning objectives.","Developed a storyboard before building the interactive module."]},
+      {h:"Development", text:"The module is being developed as an interactive web-based learning experience with AI-assisted development."}],
+    showcase:[
+      {link:"evolution/evolution_module.html", label:"Open the interactive module"},
+      {img:"evolution/evolution_ss1.png"}
+    ] },
+  
+    { title:"Educational Posters & Infographics", tags:"Visual Communication | Educational Design",
+    intro:["A collection of visual materials designed to explain educational and technical concepts in an accessible and engaging way."],
+    blocks:[],
+    layout: "gallery",
+    showcase:[
+      {img:"images/Jigsaw Learning Strategy.png"},
+      {img:"images/Network_infographic_page-0001.jpg"},
+      /*{img: "images/metu1.png"}*/] 
+  },
+  { title:"Storyboards & Multimedia Planning", tags:"Instructional Storyboarding | Video Production",
+    intro:["Storyboards are an essential part of my instructional design process. I have developed storyboards for different types of learning materials, translating content and learning objectives into structured visual plans."],
+    blocks:[
+      {h:"My work includes", items:["Storyboards for interactive Articulate Storyline courses.","Storyboards for instructional videos."]},
+      {text:"For one instructional video project on the Heimlich maneuver, I developed the storyboard and later worked with the filmed footage, editing it into an instructional video."}],
+    showcase:[
+      {img:"images/heimlich_storyboard.png"},
+      {img:"images/evolution_storyboard.png"}]
+  }
+];
+const EXPERIENCE = [
+  { role:"Teaching Assistant", org:"Sabancı University", dates:"October 2024 - August 2026", meta:"Part-time · On-site",
+    summary:"Led recitation sessions for an introductory Python programming course, taking responsibility for classroom instruction and supporting students as they developed their programming skills.",
+    bullets:["Explained programming concepts, logic, and syntax, and demonstrated approaches to problem-solving.","Prepared lesson summaries based on the questions and exercises covered in each session.","Guided students through programming problems and responded to their questions.","Graded exams and assessed students’ understanding of course concepts."] },
+  
+  { role:"Instructional designer", org:"Eyesoft", dates:"May 2022 - August 2022", meta:" Freelance, Project-based · Remote",
+    summary:"Designed and developed interactive e-learning materials, applying instructional design principles and multimedia tools to create engaging learning experiences.",
+    bullets:["Designed and developed interactive learning materials using Articulate Storyline.", "Applied adult learning principles in the development of educational content.", "Edited instructional videos using Adobe Premiere Pro, including cutting footage, refining transitions, and adding effects.", "Edited and enhanced audio files using Adobe Audition."] },
+  
+  { role:"Researcher in TÜBİTAK Projects", org:"Sabancı University", dates:"October 2024 – September 2026", meta:"Part-time · Hybrid",
+    summary:"Contributed to two university research projects. My work involved research activities, needs analysis, data analysis, and storyboarding.",
+    bullets:["Conducted interviews to gather information and understand user needs.", "Performed needs analysis to identify requirements and areas for improvement.", "Contributed to quantitative and qualitative data analysis.", "Developed storyboards to structure and communicate project ideas and learning experiences."] },
+  
+  { role:"E-learning Developer", org:"Independent Project-based Collaboration", dates:"November 2022 - May 2023", meta:"Freelance, Project-based · Remote",
+    summary:"Worked on the development of interactive educational materials through a project-based collaboration with a university professor.", 
+    bullets:["Designed and developed interactive educational materials using Articulate Storyline.", "Conducted quality checks to ensure the functionality and quality of learning materials.", "Incorporated feedback and revised materials throughout the development process."] },
+  
+  ];
+
+const EDUCATION = [
+  { role:"Master’s degree in Computer Science and Engineering", org:"Sabancı University", dates:"September 2024 - September 2026", meta:"", summary:"Completed a master's degree in Computer Science and Engineering, with a research focus on Human-Computer Interaction (HCI). Alongside my studies, I worked as a Teaching Assistant and contributed to two TÜBİTAK-funded research projects, one during each academic year. I received a full scholarship throughout my studies.", bullets:[] },
+  { role:"Bachelor’s degree in Computer Education and Instructional Technology", org:"Middle East Technical University (METU)", dates:"September 2018 - July 2023", meta:"", summary:"Graduated 3rd in my class from a multidisciplinary program combining educational sciences, instructional design, computing, and technology-enhanced learning. My studies brought together the pedagogical foundations of learning and the technical skills needed to design, develop, and evaluate digital learning experiences. The curriculum included instructional material design, web and multimedia development, distance education, programming, database and network technologies, and teaching practicum experiences.", bullets:[] }
+];
+
+
+const ILLUSTRATIONS = []; // { title:"Fox explorer", src:"data:image/png;base64,..." }
+/* burası daha sonra eklenebilir boş bırakıyorum */
+
+document.getElementById("yr").textContent=new Date().getFullYear();
+document.querySelectorAll(".cv").forEach(a=>{a.href=CV_URL;if(CV_URL==="#")a.addEventListener("click",e=>{e.preventDefault();document.getElementById("contact").scrollIntoView()})});
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+const list=document.getElementById("list"), filters=document.getElementById("filters");
+const types=["All",...new Set(PROJECTS.map(p=>p.type))]; let active="All";
+
+/* for zoomies */
+const box=document.createElement("dialog");box.className="box";box.setAttribute("aria-label","Enlarged image");
+const bi=document.createElement("img"), bt=el("p","","Click anywhere or press Esc to close");
+bt.style.cssText="color:#fff;text-align:center;margin:.7rem auto 0;font-size:.9rem";
+box.append(bi,bt);box.onclick=()=>box.close();document.body.append(box);
+function zoom(src,alt){bi.src=src;bi.alt=alt;box.showModal()}
+
+
+/* for displaying images and videos on actual sie */
+
+function shot(t){
+  if(typeof t==="string")return el("div","tilt",t);
+  if(t.link){const a=el("a","btn",t.label||"Open");;a.href=t.link;a.target="_blank";a.rel="noopener";a.style.justifySelf="start";return a}
+  const f=el("figure","shot");
+  if(t.img){const i=document.createElement("img");i.src=t.img;i.alt=t.alt||"";i.loading="lazy";i.tabIndex=0;i.setAttribute("role","button");i.onclick=()=>zoom(t.img,t.alt||"");i.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();zoom(t.img,t.alt||"")}};f.append(i)}
+  else if(t.video){const v=document.createElement("video");v.src=t.video;v.controls=true;v.preload="metadata";if(t.poster)v.poster=t.poster;f.append(v)}
+  else if(t.youtube){const i=document.createElement("iframe");i.src="https://www.youtube-nocookie.com/embed/"+t.youtube;i.title=t.title||"Video";i.loading="lazy";i.allowFullscreen=true;f.append(i)}
+  if(t.caption)f.append(el("figcaption","",t.caption));
+  return f;
+}
+
+function render(){
+  list.replaceChildren();
+  PROJECTS.filter(p=>active==="All"||p.type===active).forEach((p,i)=>{
+    const d=el("details","row"); if(p.open)d.open=true;
+    const s=el("summary"); s.append(el("span","n",String(i+1).padStart(1)),el("span","t",p.title),el("span","m",p.tags),el("span","pl")); d.append(s);
+    const b=el("div","body"+(p.layout==="gallery"?" gallery":"")), l=el("div");
+    l.append(el("p","tags",p.tags));
+    p.intro.forEach(t=>l.append(el("p","",t)));
+    p.blocks.forEach(k=>{
+      if(k.h)l.append(el("p","bh",k.h));
+      if(k.text)l.append(el("p","",k.text));
+      if(k.items){const u=el("ul");k.items.forEach(x=>u.append(el("li","",x)));l.append(u)}
+    });
+    const r=el("div","shots"); r.append(el("p","bh","Project showcase"));
+    p.showcase.forEach(t=>r.append(shot(t)));
+    b.append(l,r); d.append(b); list.append(d);
+  });
+}
+
+function entries(id,data){
+  const box=document.getElementById(id);
+  data.forEach(x=>{
+    const a=el("article","xp"), l=el("div"), r=el("div");
+    l.append(el("p","dt",x.dates)); if(x.meta)l.append(el("p","mt",x.meta));
+    r.append(el("h4","",x.role),el("p","org",x.org),el("p","",x.summary));
+    if(x.bullets&&x.bullets.length){const d=el("details"),u=el("ul");d.append(el("summary","","What I did"));x.bullets.forEach(b=>u.append(el("li","",b)));d.append(u);r.append(d)}
+    a.append(l,r);box.append(a);
+  });
+}
+
+entries("exp",EXPERIENCE);entries("edu",EDUCATION);
+function renderFilters(){
+  filters.replaceChildren(); if(PROJECTS.length<6)return;
+  types.forEach(t=>{const b=el("button","",t);b.type="button";b.setAttribute("aria-pressed",t===active);b.onclick=()=>{active=t;renderFilters();render()};filters.append(b)});
+}
+
+renderFilters();render();
+if(ILLUSTRATIONS.length){
+  document.getElementById("illustrations").hidden=false;document.getElementById("navIllus").hidden=false;
+  const g=document.getElementById("illusGrid");
+  ILLUSTRATIONS.forEach(i=>{const f=el("figure");const im=document.createElement("img");im.src=i.src;im.alt=i.title;f.append(im);g.append(f)});
+}
+
+</script>
+</body>
+</html>
