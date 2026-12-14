@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <title>Pelin - Instructional Designer & E-learning Developer</title>
-<meta name="portfolio content="Very cool portfolio of an instructional designer and e-learning developer.">
+<meta name="portfolio" content="Very cool portfolio of an instructional designer and e-learning developer.">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
 <style>
 :root{
   --violet:#5014FF; --lime:#C8F23A; --plum:#14082E; --cream:#F6F2E4; --lilac:#E4DAFF; --ink:#2A1B45;
   --display:"Bagel Fat One","Arial Rounded MT Bold","Trebuchet MS",sans-serif;
   --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light-dark; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -158,6 +160,21 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
   .contact{padding:5rem 0 4rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticker,.row summary,.row .pl{transition:none}}
+
+/* this is for dark mode color scheme*/
+@media (prefers-color-scheme:dark){
+  body{background:#150A2E;color:#E6DEFA}
+  .big,.cols h3,.xp-block h3,.xp .dt,.xp .org,.xp summary,.row .n,.row .tags,.row .bh,.row .role,.item .when{color:#B7A2FF}
+  .xp h4,.row .t{color:#fff}
+  .row .m{color:#CFC3F2}
+  .xp,.row,.item{border-top-color:#5B4A8F}
+  .xp-block>div>.xp:last-child,.list{border-bottom-color:#5B4A8F}
+  .skills li{border-color:#B7A2FF;color:#B7A2FF}
+  .filters button{border-color:#B7A2FF;color:#B7A2FF;background:transparent}
+  .filters button[aria-pressed="true"]{background:#B7A2FF;color:#150A2E}
+  .row summary:hover .t,.row summary:hover .n,.row summary:hover .m{color:var(--plum)}
+  .on-light :focus-visible{outline-color:var(--lime)}
+}
 </style>
 </head>
 <body>
