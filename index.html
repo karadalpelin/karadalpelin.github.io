@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <title>Pelin - Instructional Designer & E-learning Developer</title>
 <meta name="portfolio" content="Very cool portfolio of an instructional designer and e-learning developer.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +17,7 @@
   --violet:#5014FF; --lime:#C8F23A; --plum:#14082E; --cream:#F6F2E4; --lilac:#E4DAFF; --ink:#2A1B45;
   --display:"Bagel Fat One","Arial Rounded MT Bold","Trebuchet MS",sans-serif;
   --body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:light-dark; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme: "only light"; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -154,6 +156,7 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
   .xp{grid-template-columns:1fr;gap:.6rem}
   .xp-block{margin-top:4rem}
   .intro,.cols,.row .body{grid-template-columns:1fr;gap:2.4rem}
+  .row .shots{order:-1}
   .sticker{margin:0}
   section.lt{padding:5rem 0}
   .row .m{display:none}
@@ -161,7 +164,8 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sticker,.row summary,.row .pl{transition:none}}
 
-/* this is for dark mode color scheme*/
+/* this is for dark mode color scheme
+
 @media (prefers-color-scheme:dark){
   body{background:#150A2E;color:#E6DEFA}
   .big,.cols h3,.xp-block h3,.xp .dt,.xp .org,.xp summary,.row .n,.row .tags,.row .bh,.row .role,.item .when{color:#B7A2FF}
@@ -175,6 +179,7 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
   .row summary:hover .t,.row summary:hover .n,.row summary:hover .m{color:var(--plum)}
   .on-light :focus-visible{outline-color:var(--lime)}
 }
+  */
 </style>
 </head>
 <body>
@@ -191,7 +196,7 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
 
   <div class="wrap">
     <div class="stack">
-      <h1><span class="w1">Learning</span><span class="w2">Experience</span><span class="w3">Design</span><!--<span class="w4">design</span>--></h1>
+      <h1><span class="w1">Learning</span><span class="w2">Experience</span><span class="w3">Designer</span><!--<span class="w4">design</span>--></h1>
     </div>
     <div class="fig" aria-label="Photo of me">
       <div class="disc"></div>
@@ -202,12 +207,12 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
     <div class="intro">
       <div style="position:relative">
         <svg class="spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 L24 16 L37 20 L24 24 L20 37 L16 24 L3 20 L16 16 Z"/></svg>
-        <p>I’m Pelin, an instructional designer based in Türkiye. I build
-          <span class="circled">e-learning<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M12 32 C8 8 188 2 196 26 C204 54 40 60 14 38"/></svg></span>
-          that people finish, remember and enjoy, mixing learning theory, research and a bit of code.</p>
+        <p>I’m Pelin, an instructional designer based in Türkiye. I create engaging
+          <span class="circled"> learning experiences <svg viewBox="15 0 185 60" preserveAspectRatio="none" aria-hidden="true"><path d="M12 32 C8 8 188 2 196 26 C204 54 40 60 14 38"/></svg></span>
+           that help people learn, remember, and put knowledge into practice, bringing together learning theory, research, and a little bit of code.</p>
         <div class="cta">
           <a class="btn" href="#work">See my work</a>
-          <a class="btn alt cv" href="#" target="_blank">Download CV</a>
+          <!--<a class="btn alt cv" href="#" target="_blank">Download CV</a>-->
         </div>
       </div>
       <!--<a class="sticker" href="#work"><b>Now building</b>Evolution, an interactive e-learning module. Case study coming soon.</a>-->
@@ -219,7 +224,9 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
 <section class="lt" id="about">
   <div class="wrap">
     <h2 class="big rot-r">About</h2>
-    <p>I come from teaching and research, and I build on it with instructional design, e-learning development and programming. I care about why a learning experience is designed the way it is, not only how it looks.</p>
+    <p>I'm an instructional designer with a background in Computer Education and Instructional Technology and a master's degree in Computer Science and Engineering.</p>
+    <p>I design and develop learner-centered e-learning experiences, combining instructional design, educational technology, and interactive development. With experience in instructional design, elearning development, teaching, and Human-Computer Interaction research, I bring both a learning-focused and human-centered perspective to my work.</p>
+    
     <ul class="skills" aria-label="Skills">
       <li>Instructional design</li>
       <li>ADDIE</li>
@@ -271,7 +278,7 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
 const CV_URL = "files/cv_pelin_karadal.pdf";
 const PROJECTS = [
   { title:"METU Student Orientation", tags:"Interactive E-learning | Articulate Storyline | SCORM", open:true,
-    intro:["Starting university can be overwhelming. At METU, new students need to navigate a large campus, understand university procedures, and find reliable information across various sources. Some practical knowledge is also passed down informally through more experienced students.","The goal of this project was to bring essential official and experience-based information together in one accessible learning experience."],
+    intro:["Starting university can be overwhelming. At METU, new students need to navigate a large campus, understand university procedures, and find reliable information across various sources. Some practical knowledge is also passed down informally through more experienced students.","The goal of this project was to bring essential official and experience-based information together in one learning experience."],
     blocks:[
       {h:"My contribution", items:["Conducted needs and learner analysis and helped define the learning objectives.","Gathered, organized, and developed the learning content.","Created storyboards for the entire learning experience.","Designed and developed interactive learning materials in Articulate Storyline, including informational slides, quizzes, and mini-games.","Created an interactive campus navigation game using an illustrated map of METU, allowing learners to practise locating important places."]},
       {h:"Design & development", text:"The project followed an instructional design process informed by ADDIE. The final course was published as a SCORM package for integration into a learning management system."}],
@@ -292,7 +299,7 @@ const PROJECTS = [
     ] },
   
     { title:"Educational Posters & Infographics", tags:"Visual Communication | Educational Design",
-    intro:["A collection of visual materials designed to explain educational and technical concepts in an accessible and engaging way."],
+    intro:["A collection of visual materials designed to explain educational and technical concepts in an engaging way."],
     blocks:[],
     layout: "gallery",
     showcase:[
