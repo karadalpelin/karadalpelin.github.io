@@ -46,7 +46,15 @@ p{max-width:58ch;margin:.7rem 0}
 .fig{position:absolute;right:max(1.4rem,calc((100vw - 1200px)/2 + 1.4rem));top:42rem;width:min(34vw,360px);aspect-ratio:1;z-index:1}
 .fig .disc{position:absolute;inset:0;background:var(--plum);border-radius:50%}
 .fig .photo{position:absolute;inset:14% 14% 0;background:var(--lilac);color:var(--plum);border-radius:50% 50% 0 0;display:grid;place-items:center;text-align:center;font-size:.9rem;padding:1rem;overflow:hidden}
-.fig img{width:115%;height:115%;object-fit:cover}
+.fig .photo img{
+  --zoom:1.3;   /* 1 = no zoom, 1.3 = 30% bigger */
+  --x:0%;       /* positive moves the photo right, negative moves it left */
+  --y:30%;       /* positive moves it down, negative moves it up */
+  position:absolute;inset:0;width:100%;height:100%;display:block;
+  object-fit:cover;object-position:50% 100%;
+  transform-origin:50% 100%;
+  transform:translate(var(--x),var(--y)) scale(var(--zoom));
+}
 .conf{position:absolute;z-index:1}
 .dia{width:34px;height:46px;background:var(--lime);transform:rotate(-24deg) skewX(-14deg);right:44%;top:46rem}
 .dot{width:36px;height:36px;border-radius:50%;background:var(--plum);left:2.5%;top:30rem}
@@ -200,7 +208,7 @@ footer{background:var(--violet);color:#CFC2FF;text-align:center;padding:0 1.4rem
     </div>
     <div class="fig" aria-label="Photo of me">
       <div class="disc"></div>
-      <div class="photo" id="photo"><img src="/images/foto-portfolyo.jpg" alt="bne"></div>
+      <div class="photo" id="photo"><img src="images/foto-portfolyo.jpg" alt="bne"></div>
     </div>
     <span class="conf dia" aria-hidden="true"></span><span class="conf dot" aria-hidden="true"></span>
 
